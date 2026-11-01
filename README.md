@@ -1,17 +1,19 @@
-# bat
+# unraid-bat
 
-This is the repository for the unraid bat plugin.
+An Unraid plugin that installs bat ([upstream](https://github.com/sharkdp/bat)).
 
-<img src="https://git.panaetius.co.uk/dtomlinson91/unraid-bat/raw/branch/main/assets/unraid-bat.svg"/>
+## Install
 
-## description
+In the Unraid web UI, go to **Plugins > Install Plugin** and paste this URL:
 
-A cat(1) clone with syntax highlighting and Git integration.
+```
+https://github.com/dtomlinson91/unraid-bat/raw/main/unraid-bat.plg
+```
 
-See the [git repository](https://github.com/sharkdp/bat) for bat for more information.
+## Release
 
-## dev
+The `release` workflow uses the shared workflow in [unraid-plugin-template](https://github.com/dtomlinson91/unraid-plugin-template).
+It runs every Monday, and it releases a new plugin version when upstream has a new release.
+To release by hand, run the workflow from the **Actions** tab.
 
-Drone builds the plugin source using cargo on a new tag creation.
-
-Tag versions follow bat releases.
+The plugin settings are in `plugin.conf`. The text for the Unraid Plugins page is in `description.md`.
